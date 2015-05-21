@@ -26,3 +26,21 @@ resolvers ++= Seq(
 ```
 
 After that, you just have to put on your `pom.xml` or `build.sbt` file your desired modules.
+
+#### Without Maven repositories
+
+Without Maven repositories, you have to deal with our Git repository as explain below:
+
+To acquire PowerAPI, simply clone it via your Git client:
+
+```bash
+git clone git://github.com/Spirals-Team/powerapi
+```
+
+As PowerAPI is a [sbt](http://www.scala-sbt.org/) managed project, you have to launch the `publishLocal` command at the root directory (here, `POWERAPI_DIR`) in order to compile and install it to your local machine.
+To be able to use the metrics from the hardware counters, PowerAPI has to be installed and used as a root user.
+
+```bash
+cd $POWERAPI_DIR
+sudo sbt publishLocal
+```
