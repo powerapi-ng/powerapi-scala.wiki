@@ -27,7 +27,7 @@ resolvers ++= Seq(
 
 After that, you just have to put on your `pom.xml` or `build.sbt` file your desired modules.
 
-#### Without Maven repositories
+### Without Maven repositories
 
 Without Maven repositories, you have to deal with our Git repository as explain below:
 
