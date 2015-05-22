@@ -6,4 +6,5 @@ You can [download](https://github.com/Spirals-Team/powerapi/releases/download/3.
 
 - Unzip the archive, add the required configuration in ```./conf``` folder
 - Use the CLI ```./bin/powerapi``` to display the help (some modules require the sudo access)
-- Do not forget to configure correctly the modules (see an [example](https://github.com/Spirals-Team/powerapi/wiki/Configuration-example) on how to configure a module)
+
+Do not forget to configure correctly the modules (see an [example](https://github.com/Spirals-Team/powerapi/wiki/Configuration-example) on how to configure a module)
