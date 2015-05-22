@@ -10,14 +10,13 @@ Thus, we need to use the _dvfs_ CPU `Module` implementation [DVFS](http://en.wik
 ```scala
 val dvfs = PowerMeter.loadModule(CpuDvfsModule())
 ```
-:
 2. Create the output object:
-
+:
 ```scala
 val console = new ConsoleDisplay
 ```
 3. Ask to PowerAPI to provide the CPU energy spent by the 123 process during 5 minutes, every 500 milliseconds, using a _console Reporter_ and aggregating results produced every 500 milliseconds:
-
+:
 ```scala
 val monitoring = dvfs.monitor(500.milliseconds)(123) to console
 dvfs.waitFor(5.minutes)
