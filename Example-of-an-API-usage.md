@@ -34,3 +34,5 @@ PowerAPI integrates a `Reporter` using the [JFreeChart](http://www.jfree.org/jfr
 val chart = new JFreeChartDisplay
 monitoring to chart
 ```
+
+Do not forget to configure correctly the modules (see an [example](https://github.com/Spirals-Team/powerapi/wiki/Configuration-example) on how to configure a module)
