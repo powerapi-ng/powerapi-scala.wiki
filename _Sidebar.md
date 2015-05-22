@@ -1,5 +1,5 @@
 * [Home](https://github.com/Spirals-Team/powerapi/wiki)
-* [Getting started]()
+* [Getting started](https://github.com/Spirals-Team/powerapi/wiki/Getting-started)
   * [CLI](https://github.com/Spirals-Team/powerapi/wiki/Getting-started-CLI)
   * [API](https://github.com/Spirals-Team/powerapi/wiki/Getting-started-API)
 * [Example of an API usage](https://github.com/Spirals-Team/powerapi/wiki/Example-of-an-API-usage)
