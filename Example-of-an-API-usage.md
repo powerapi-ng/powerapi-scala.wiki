@@ -6,11 +6,11 @@ Assume that process run under Linux, using a [procfs](http://en.wikipedia.org/wi
 Thus, we need to use the _dvfs_ CPU `Module` implementation [DVFS](http://en.wikipedia.org/wiki/Voltage_and_frequency_scaling "DVFS") version. Add to this the desire to display CPU energy spent by process into a console. So we need to:
 
 1. Choose the required module(s).
-
-:```scala
+:
+```scala
 val dvfs = PowerMeter.loadModule(CpuDvfsModule())
-:```
-
+```
+:
 2. Create the output object:
 
 ```scala
