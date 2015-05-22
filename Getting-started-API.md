@@ -58,3 +58,5 @@ You can use PowerAPI as a _Jar project_ in your `pom.xml` or `build.sbt` file by
 ```
 libraryDependencies += "org.powerapi" % "powerapi-core_2.11" % "3.1"
 ```
+
+Do not forget to configure correctly the modules (see an [example](https://github.com/Spirals-Team/powerapi/wiki/Configuration-example) on how to configure a module).
