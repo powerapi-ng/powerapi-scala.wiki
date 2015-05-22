@@ -7,9 +7,9 @@ Thus, we need to use the _dvfs_ CPU `Module` implementation [DVFS](http://en.wik
 
 1. Choose the required module(s).
 
-```scala
-:val dvfs = PowerMeter.loadModule(CpuDvfsModule())
-```
+:```scala
+val dvfs = PowerMeter.loadModule(CpuDvfsModule())
+:```
 
 2. Create the output object:
 
