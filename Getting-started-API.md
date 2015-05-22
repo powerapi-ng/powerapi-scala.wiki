@@ -59,7 +59,7 @@ You can use PowerAPI as a _Jar project_ in your `pom.xml` or `build.sbt` file by
 libraryDependencies += "org.powerapi" % "powerapi-core_2.11" % "3.1"
 ```
 
-<span id="configuration">## How to configure it</span>
+## <span id="configuration">How to configure it</span>
 
 As said before, configuration part is managed by the [Typesafe Config](https://github.com/typesafehub/config "Typesafe Config"). Thus, be aware to properly configure PowerAPI from a `.conf` file(s).
 
