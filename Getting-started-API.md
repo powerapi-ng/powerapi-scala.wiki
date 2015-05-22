@@ -45,7 +45,7 @@ sudo sbt publishLocal
 
 ## How to use it
 
-You can use PowerAPI as a Jar project in your pom.xml or build.sbt file by adding these following lines:
+You can use PowerAPI as a _Jar project_ in your `pom.xml` or `build.sbt` file by adding these following lines:
 - pom.xml
 ```xml
 <dependency>
