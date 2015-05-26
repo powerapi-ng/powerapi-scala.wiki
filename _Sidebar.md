@@ -3,4 +3,4 @@
   * [CLI](https://github.com/Spirals-Team/powerapi/wiki/Getting-started-CLI)
   * [API](https://github.com/Spirals-Team/powerapi/wiki/Getting-started-API)
 * [Example of an API usage](https://github.com/Spirals-Team/powerapi/wiki/Example-of-an-API-usage)
-* [Configuration example](https://github.com/Spirals-Team/powerapi/wiki/Configuration-example)
+* [Modules configuration](https://github.com/Spirals-Team/powerapi/wiki/Modules-configuration)
