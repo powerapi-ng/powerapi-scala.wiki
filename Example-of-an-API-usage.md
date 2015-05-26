@@ -35,4 +35,4 @@ val chart = new JFreeChartDisplay
 monitoring to chart
 ```
 
-Do not forget to configure correctly the modules (see an [example](https://github.com/Spirals-Team/powerapi/wiki/Configuration-example) on how to configure a module)
+Do not forget to configure correctly the modules (see [here](https://github.com/Spirals-Team/powerapi/wiki/Modules-configuration) on how to configure a module)
