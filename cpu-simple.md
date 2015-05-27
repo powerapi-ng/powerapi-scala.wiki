@@ -8,7 +8,7 @@
 powerapi.cpu.tdp = 35
 ```
 
-## TDP factor
+## TDP factor (optional)
 
 - CPU Thermal Design Power (TDP) factor. (see JouleSort: A Balanced Energy-Efﬁciency Benchmark, by Rivoire et al.)
 - Default value : `0.7`
