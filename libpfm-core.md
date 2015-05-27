@@ -25,7 +25,7 @@ powerapi.cpu.topology = [
 
 ## Enabled bits
 
-- List of enabled bits for the perf_event_open maccro. The bits to configure are described in the structure perf_event_attr available [here](see http://manpages.ubuntu.com/manpages/trusty/en/man2/perf_event_open.2.html).
+- List of enabled bits for the perf_event_open maccro. The bits to configure are described in the structure perf_event_attr available [here](http://manpages.ubuntu.com/manpages/trusty/en/man2/perf_event_open.2.html).
 - Default value : `List[Int]()`
 
 ### Example
