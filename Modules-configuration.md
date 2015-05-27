@@ -4,4 +4,3 @@ Module list :
 - [cpu-simple](https://github.com/Spirals-Team/powerapi/wiki/cpu-simple)
 - [cpu-dvfs](https://github.com/Spirals-Team/powerapi/wiki/cpu-dvfs)
 - [powerspy]()
-- [rapl]()
