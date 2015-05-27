@@ -3,4 +3,4 @@ As said before, configuration part is managed by the [Typesafe Config](https://g
 Module list :
 - [cpu-simple](https://github.com/Spirals-Team/powerapi/wiki/cpu-simple)
 - [cpu-dvfs](https://github.com/Spirals-Team/powerapi/wiki/cpu-dvfs)
-- [powerspy]()
+- [powerspy](https://github.com/Spirals-Team/powerapi/wiki/powerspy)
