@@ -10,7 +10,7 @@ powerapi.actors.timeout = 10000ms
 
 ## Topology
 
-- The topology of the processor
+- The topology of the processor. The index below correspond to the index of logical cores of your CPU (finding on /proc/cpuinfo)
 - Default value : `Map()`
 
 ### Example
