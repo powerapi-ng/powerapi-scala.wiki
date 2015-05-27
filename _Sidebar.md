@@ -6,4 +6,3 @@
 * [Modules configuration](https://github.com/Spirals-Team/powerapi/wiki/Modules-configuration)
   * [cpu-simple](https://github.com/Spirals-Team/powerapi/wiki/cpu-simple)
   * [cpu-dvfs](https://github.com/Spirals-Team/powerapi/wiki/cpu-dvfs)
-  * [libpfm-core](https://github.com/Spirals-Team/powerapi/wiki/libpfm-core)
