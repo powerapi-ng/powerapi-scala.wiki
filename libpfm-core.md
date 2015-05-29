@@ -1,4 +1,4 @@
-## Actor's timeout
+## Actor's timeout (optional)
 
 - The maximum time an actor can wait to receive a message.
 - Default value : `1s`
