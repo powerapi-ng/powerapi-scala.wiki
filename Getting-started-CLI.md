@@ -1,6 +1,6 @@
 ## How to acquire it
 
-You can [download](https://github.com/Spirals-Team/powerapi/releases/download/3.1/powerapi-cli-3.1.tar.gz) the CLI and use it as described below.
+You can [download](https://github.com/Spirals-Team/powerapi/releases/download/3.2/powerapi-cli-3.2.tgz) the CLI and use it as described below.
 
 ## How to use it
 
