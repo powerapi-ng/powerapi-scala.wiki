@@ -1,4 +1,4 @@
-This module uses the TDP and TDP factor parameters from [cpu-simple](https://github.com/Spirals-Team/powerapi/wiki/cpu-simple) module.
+This module uses the TDP and TDP factor parameters from [procfs-cpu-simple](https://github.com/Spirals-Team/powerapi/wiki/procfs-cpu-simple) module.
 
 ## Frequencies/Voltage
 
