@@ -4,6 +4,6 @@
   * [API](https://github.com/Spirals-Team/powerapi/wiki/Getting-started-API)
     * [Example of usage](https://github.com/Spirals-Team/powerapi/wiki/Example-of-usage)
 * [Modules configuration](https://github.com/Spirals-Team/powerapi/wiki/Modules-configuration)
-  * [cpu-simple](https://github.com/Spirals-Team/powerapi/wiki/cpu-simple)
+  * [procfs-cpu-simple](https://github.com/Spirals-Team/powerapi/wiki/procfs-cpu-simple)
   * [cpu-dvfs](https://github.com/Spirals-Team/powerapi/wiki/cpu-dvfs)
   * [powerspy](https://github.com/Spirals-Team/powerapi/wiki/powerspy)
