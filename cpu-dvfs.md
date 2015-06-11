@@ -2,7 +2,7 @@
 
 This module uses the TDP and TDP factor parameters from [procfs-cpu-simple](https://github.com/Spirals-Team/powerapi/wiki/procfs-cpu-simple) module.
 
-You can use this module by using the given companion object:  ```ProcFSCpuSimpleModule ```.
+You can use this module by using the given companion object:  ```CpuDvfsModule ```.
 
 ## Configuration
 
