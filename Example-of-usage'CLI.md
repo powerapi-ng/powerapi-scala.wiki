@@ -1,10 +1,21 @@
 ## What is the CPU energy spent by the 123 process? Please give me fresh results every 500 milliseconds
 
-To do this with CLI, you have to type this following command at the root folder of the PowerAPI archive:
+To do this (under Linux systems) with CLI, you have to type this following command at the root folder of the PowerAPI archive:
 
 ```bash
 ./bin/powerapi \
-    modules proc-cpu-simple \
+    modules procfs-cpu-simple \
+    monitor \
+      --frequency 500 \
+      --targets 123 \
+      --console
+```
+
+And this command for Windows and Mac OSX:
+
+```bash
+./bin/powerapi \
+    modules sigar-cpu-simple \
     monitor \
       --frequency 500 \
       --targets 123 \
