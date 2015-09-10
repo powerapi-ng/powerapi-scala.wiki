@@ -11,7 +11,7 @@ To do this (under Linux systems) with CLI, you have to type this following comma
       --console
 ```
 
-And this command for Windows and Mac OSX:
+And this command for Windows and Mac OS X:
 
 ```bash
 ./bin/powerapi \
