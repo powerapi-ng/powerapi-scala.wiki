@@ -7,4 +7,5 @@
 * [Modules](https://github.com/Spirals-Team/powerapi/wiki/Modules)
   * [procfs-cpu-simple](https://github.com/Spirals-Team/powerapi/wiki/procfs-cpu-simple)
   * [cpu-dvfs](https://github.com/Spirals-Team/powerapi/wiki/cpu-dvfs)
+  * [omegawatt](https://github.com/Spirals-Team/powerapi/wiki/omegawatt)
   * [powerspy](https://github.com/Spirals-Team/powerapi/wiki/powerspy)
