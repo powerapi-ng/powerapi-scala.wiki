@@ -61,6 +61,8 @@ Under Windows and Mac OS X:
 
 ## What is the CPU energy spent by a Docker container named Hello_world?
 
+Only under Linux systems:
+
 ```bash
 ./bin/powerapi \
     modules procfs-cpu-simple \
