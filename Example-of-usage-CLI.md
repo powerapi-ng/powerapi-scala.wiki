@@ -22,6 +22,8 @@ And this command for Windows and Mac OS X:
       --console
 ```
 
+(The sigar-cpu-simple is required to run PowerAPI under Windows and Mac OS X systems.)
+
 ## What is the CPU energy spent by Firefox? Please give me fresh results every second into chart
 
 Under Linux systems:
@@ -44,4 +46,26 @@ Under Windows and Mac OS X:
       --frequency 1000 \
       --apps firefox \
       --chart
+```
+
+## What is the total CPU energy spent by the whole processes?
+
+```bash
+./bin/powerapi \
+    modules procfs-cpu-simple \
+    monitor \
+      --frequency 1000 \
+      --all \
+      --console
+```
+
+## What is the CPU energy spent by a Docker container named Hello_world?
+
+```bash
+./bin/powerapi \
+    modules procfs-cpu-simple \
+    monitor \
+      --frequency 1000 \
+      --container Hello_world \
+      --console
 ```
