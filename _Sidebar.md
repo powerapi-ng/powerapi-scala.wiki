@@ -5,6 +5,7 @@
   * [API](https://github.com/Spirals-Team/powerapi/wiki/Getting-started-API)
     * [Example of usage](https://github.com/Spirals-Team/powerapi/wiki/Example-of-usage-API)
   * [Daemon](https://github.com/Spirals-Team/powerapi/wiki/Getting-started-Daemon)
+    * [Example of usage](https://github.com/Spirals-Team/powerapi/wiki/Example-of-usage-Daemon)
 * [Modules](https://github.com/Spirals-Team/powerapi/wiki/Modules)
   * [procfs-cpu-simple](https://github.com/Spirals-Team/powerapi/wiki/procfs-cpu-simple)
   * [cpu-dvfs](https://github.com/Spirals-Team/powerapi/wiki/cpu-dvfs)
