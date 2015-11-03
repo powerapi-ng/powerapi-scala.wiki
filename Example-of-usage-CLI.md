@@ -21,3 +21,27 @@ And this command for Windows and Mac OS X:
       --pids 123 \
       --console
 ```
+
+## What is the CPU energy spent by Firefox? Please give me fresh results every second into chart
+
+Under Linux systems:
+
+```bash
+./bin/powerapi \
+    modules procfs-cpu-simple \
+    monitor \
+      --frequency 1000 \
+      --apps firefox \
+      --chart
+```
+
+Under Windows and Mac OS X:
+
+```bash
+./bin/powerapi \
+    modules sigar-cpu-simple \
+    monitor \
+      --frequency 1000 \
+      --apps firefox \
+      --chart
+```
