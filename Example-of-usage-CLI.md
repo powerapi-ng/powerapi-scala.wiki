@@ -7,7 +7,7 @@ To do this (under Linux systems) with CLI, you have to type this following comma
     modules procfs-cpu-simple \
     monitor \
       --frequency 500 \
-      --targets 123 \
+      --pids 123 \
       --console
 ```
 
@@ -18,6 +18,6 @@ And this command for Windows and Mac OS X:
     modules sigar-cpu-simple \
     monitor \
       --frequency 500 \
-      --targets 123 \
+      --pids 123 \
       --console
 ```
