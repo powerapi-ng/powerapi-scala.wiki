@@ -1,7 +1,7 @@
 ## Details
 
 You can use this reporter by using the given actor:  ```FuseReporter ```.
-For more information about Fuse, see this [page] (http://fuse.sourceforge.net/)
+For more information about Fuse, see this [page] (http://fuse.sourceforge.net/).
 
 For using this reporter with the API:
 
