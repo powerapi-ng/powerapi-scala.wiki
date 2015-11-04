@@ -11,3 +11,6 @@
   * [cpu-dvfs](https://github.com/Spirals-Team/powerapi/wiki/cpu-dvfs)
   * [omegawatt](https://github.com/Spirals-Team/powerapi/wiki/omegawatt)
   * [powerspy](https://github.com/Spirals-Team/powerapi/wiki/powerspy)
+* [Reporters](https://github.com/Spirals-Team/powerapi/wiki/Reporters)
+  * [fuse](https://github.com/Spirals-Team/powerapi/wiki/Fuse-reporter)
+  * [rest](https://github.com/Spirals-Team/powerapi/wiki/REST-reporter)
