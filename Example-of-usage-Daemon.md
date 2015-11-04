@@ -21,7 +21,7 @@ powerapi.daemon.load = [
 ]
 ```
 
-After this, you can start the daemon and thus the monitoring as following:
+After this, you can start the daemon and thus the monitoring of the 123 process, as following:
 
 
 ```bash
