@@ -28,3 +28,25 @@ powerapi.rest.host-address = "192.168.1.25"
 ```
 powerapi.rest.database-address = "192.168.1.40"
 ```
+
+## Execution
+
+In these exemples, the host and database address is 127.0.0.1
+
+To see all monitored processes :
+
+```bash
+curl http://127.0.0.1/energy
+```
+
+To start monitoring of the 123 process:
+
+```bash
+curl -X POST http://127.0.0.1/energy/123/start
+```
+
+To stop monitoring of the 123 process:
+
+```bash
+curl -X POST http://127.0.0.1/energy/123/stop
+```
