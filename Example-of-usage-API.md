@@ -55,3 +55,7 @@ monitoring to chart
 ```
 
 Do not forget to configure correctly the modules (see [here](https://github.com/Spirals-Team/powerapi/wiki/Modules-configuration) on how to configure a module)
+
+## Others examples
+
+To see others examples about building of powermeters with the API, click [here](https://github.com/Spirals-Team/powerapi/tree/develop/powerapi-powermeter)
