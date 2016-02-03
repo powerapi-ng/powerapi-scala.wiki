@@ -29,6 +29,13 @@ The source code used for this experiment (_cf. Section 5.4_) is checked inside t
 The source code used for this experiment (_cf. Section 5.5_) is checked inside the `exp-system-impact-xeon` project.
 
 ### How to build?
+* Clone the repository: `git clone https://github.com/Spirals-Team/powerapi.git``
+* Checkout the USENIX ATC '16 branch: `git checkout research/usenix-atc-16`
+* Go to the parent sbt project: `cd powerapi-usenix-atc16`
+* Launch sbt: `sbt`, and choose one of the project listed below: `> project ...`
+* Create a self-running app: `universal:packageZipTarball`
+* Get the app packaged as a tarball, extract it, configure it (`conf/`) and use it (`sudo ./bin/...`)
+
 All projects are listed in the `powerapi-usenix-atc16` project.
 * `hpc-analysis-default`
 * `hpc-analysis-arm`
