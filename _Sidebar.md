@@ -14,3 +14,5 @@
 * [Reporters](https://github.com/Spirals-Team/powerapi/wiki/Reporters)
   * [fuse](https://github.com/Spirals-Team/powerapi/wiki/Fuse-reporter)
   * [rest](https://github.com/Spirals-Team/powerapi/wiki/REST-reporter)
+* Publications
+  * [USENIX ATC '16](https://github.com/Spirals-Team/powerapi/wiki/The-Next-700-CPU-Power-Models)
