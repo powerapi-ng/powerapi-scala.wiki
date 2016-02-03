@@ -7,6 +7,7 @@ To be able to launch the analysis or the experiments, you must install:
 * [libpfm-4.6](), to get an extended access to hardware counters.
 * `bluez` and `libbluetooth-dev`, to use the external [PowerSPY](http://www.alciom.com/en/products/powerspy2-en-gb-2.html) power meter.
 * `sbt`, to compile and create self-running apps.
+
 ## Setups
 Processor  | Freq.| Design | TDP | SMT | DVFS | Turbo | OS | Kernel | Details
 -----------|------|--------|-----|-----|------|-------|----|--------|--------|
