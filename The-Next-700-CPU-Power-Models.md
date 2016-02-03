@@ -1,7 +1,7 @@
 ## Overview
 This pages describes the settings, analysis and experiments presented in the USENIX paper.
 
-The source code is checked in the [USENIX ATC '16](https://github.com/Spirals-Team/powerapi/tree/research/usenix-atc16/powerapi-usenix-atc16) branch.
+The source code is checked in the [USENIX ATC '16](https://github.com/Spirals-Team/powerapi/tree/research/usenix-atc16/powerapi-usenix-atc16) folder.
 
 ## Prerequisites
 To launch the analysis or the experiments, you must install:
