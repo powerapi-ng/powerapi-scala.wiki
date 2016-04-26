@@ -1,7 +1,7 @@
 ## Overview
-This pages describes the settings, analysis and experiments presented in the USENIX paper.
+This pages describes the settings, analysis and experiments presented in the Middleware 2016 paper [under submission].
 
-The source code is checked in the [USENIX ATC '16](https://github.com/Spirals-Team/powerapi/tree/research/usenix-atc16/powerapi-usenix-atc16) folder.
+The source code is checked in the [Middleware'16](https://github.com/Spirals-Team/powerapi/tree/research/middleware-16/powerapi-middleware-16) folder.
 
 ## Prerequisites
 To launch the analysis or the experiments, you must install:
@@ -30,13 +30,13 @@ The source code used for this experiment (_cf. Section 5.5_) is checked inside t
 
 ### How to build?
 * Clone the repository: `git clone https://github.com/Spirals-Team/powerapi.git``
-* Checkout the USENIX ATC '16 branch: `git checkout research/usenix-atc-16`
-* Go to the parent sbt project: `cd powerapi-usenix-atc16`
+* Checkout the Middleware'16 branch: `git checkout research/middleware-16`
+* Go to the parent sbt project: `cd powerapi-middleware-16`
 * Launch sbt: `sbt`, and choose one of the project listed below: `> project ...`
 * Create a self-running app: `universal:packageZipTarball`
 * Get the app packaged as a tarball, extract it, configure it (`conf/`) and use it (`sudo ./bin/...`)
 
-All projects are listed in the `powerapi-usenix-atc16` project.
+All projects are listed in the `powerapi-middleware-16` project.
 * `hpc-analysis-default`
 * `hpc-analysis-arm`
 * `exp-domain-pmodel-tegra-1c`
