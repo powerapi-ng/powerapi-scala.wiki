@@ -15,4 +15,4 @@
   * [fuse](https://github.com/Spirals-Team/powerapi/wiki/Fuse-reporter)
   * [rest](https://github.com/Spirals-Team/powerapi/wiki/REST-reporter)
 * Publications
-  * [MIDDLEWARE '16](https://github.com/Spirals-Team/powerapi/wiki/PowerAPI:-A Middleware-Toolkit-to-Learn-and-Monitor-the CPU-Power-Consumption)
+  * [Middleware '16](https://github.com/Spirals-Team/powerapi/wiki/PowerAPI:-A Middleware-Toolkit-to-Learn-and-Monitor-the CPU-Power-Consumption)
