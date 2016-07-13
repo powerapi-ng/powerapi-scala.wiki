@@ -1,5 +1,5 @@
 ## Overview
-This pages describes the settings, analysis and experiments presented in the TOCS submission.
+This pages describes the settings, analysis and experiments presented in the Middleware'16 submission.
 
 The source code is checked in the [Middleware'16](https://github.com/Spirals-Team/powerapi/tree/research/middleware-16/powerapi-middleware-16) folder.
 
