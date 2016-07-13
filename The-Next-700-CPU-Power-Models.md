@@ -1,7 +1,7 @@
 ## Overview
-This pages describes the settings, analysis and experiments presented in the Middleware 2016 paper [under submission].
+This pages describes the settings, analysis and experiments presented in the TOCS submission.
 
-The source code is checked in the [Middleware'16](https://github.com/Spirals-Team/powerapi/tree/research/middleware-16/powerapi-middleware-16) folder.
+The source code is checked in the [TOCS'16](https://github.com/Spirals-Team/powerapi/tree/research/tocs-16/powerapi-tocs-16) folder.
 
 ## Prerequisites
 To launch the analysis or the experiments, you must install:
@@ -9,7 +9,7 @@ To launch the analysis or the experiments, you must install:
 * `openjdk-7-jdk` and `openjdk-7-jre`, to get java.
 * [libpfm-4.6](http://perfmon2.sourceforge.net/), to get an extended access to hardware counters.
 * `bluez` and `libbluetooth-dev`, to use the external [PowerSPY](http://www.alciom.com/en/products/powerspy2-en-gb-2.html) power meter.
-* [parsec-2.1](http://parsec.cs.princeton.edu/), [NPB-3.3.1](https://www.nas.nasa.gov/publications/npb.html), [SpecJBB](https://www.spec.org/jbb2013/), as workloads used in our paper.
+* [parsec-2.1](http://parsec.cs.princeton.edu/), [NPB-3.3.1](https://www.nas.nasa.gov/publications/npb.html), [SpecJBB](https://www.spec.org/jbb2013/), as workloads used in our article.
 
 ## Source code
 Several sbt projects, based on PowerAPI, have been developed upon needs.
@@ -30,13 +30,13 @@ The source code used for this experiment (_cf. Section 5.5_) is checked inside t
 
 ### How to build?
 * Clone the repository: `git clone https://github.com/Spirals-Team/powerapi.git``
-* Checkout the Middleware'16 branch: `git checkout research/middleware-16`
-* Go to the parent sbt project: `cd powerapi-middleware-16`
+* Checkout the Middleware'16 branch: `git checkout research/tocs-16`
+* Go to the parent sbt project: `cd powerapi-tocs-16`
 * Launch sbt: `sbt`, and choose one of the project listed below: `> project ...`
 * Create a self-running app: `universal:packageZipTarball`
 * Get the app packaged as a tarball, extract it, configure it (`conf/`) and use it (`sudo ./bin/...`)
 
-All projects are listed in the `powerapi-middleware-16` project.
+All projects are listed in the `powerapi-tocs-16` project.
 * `hpc-analysis-default`
 * `hpc-analysis-arm`
 * `exp-domain-pmodel-tegra-1c`
