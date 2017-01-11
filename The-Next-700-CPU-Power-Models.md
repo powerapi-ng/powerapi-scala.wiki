@@ -1,7 +1,7 @@
 ## Overview
-This pages describes the settings, analysis and experiments presented in the TOCS submission.
+This pages describes the settings, analysis and experiments presented in the TOMPECS submission.
 
-The source code is checked in the [TOCS'16](https://github.com/Spirals-Team/powerapi/tree/research/tocs-16/powerapi-tocs-16) folder.
+The source code is checked in the [TOMPECS'16](https://github.com/Spirals-Team/powerapi/tree/research/tompecs-16/powerapi-tocs-16) folder.
 
 ## Prerequisites
 To launch the analysis or the experiments, you must install:
@@ -17,26 +17,26 @@ Several sbt projects, based on PowerAPI, have been developed upon needs.
 Each project has its own configuration, and has to be adapted when needed.
 
 ### HPC events analysis
-The source code used during the **Learning Phase** (_cf. Section 3.1_) is checked inside the `hpc-analysis-default` project for Intel or AMD architectures, or the `hpc-analysis-arm` project for ARM architecture instead.
+The source code used during the **Learning Phase** is checked inside the `hpc-analysis-default` project for Intel or AMD architectures, or the `hpc-analysis-arm` project for ARM architecture instead.
 
 ### Process-level Power Monitoring
-The source code used for this experiment (_cf. Section 5.3_) is checked inside the `exp-process-level-xeon` project.
+The source code used for this experiment is checked inside the `exp-process-level-xeon` project.
 
 ### Adaptive CPU Power Models
-The source code used for this experiment (_cf. Section 5.4_) is checked inside the `exp-domain-pmodel-tegra-1c` and `exp-domain-pmodel-tegra-4c` projects.
+The source code used for this experiment is checked inside the `exp-domain-pmodel-tegra-1c` and `exp-domain-pmodel-tegra-4c` projects.
 
 ### System Impact on CPU Power Models
-The source code used for this experiment (_cf. Section 5.5_) is checked inside the `exp-system-impact-xeon` project.
+The source code used for this experiment is checked inside the `exp-system-impact-xeon` project.
 
 ### How to build?
 * Clone the repository: `git clone https://github.com/Spirals-Team/powerapi.git``
-* Checkout the Middleware'16 branch: `git checkout research/tocs-16`
-* Go to the parent sbt project: `cd powerapi-tocs-16`
+* Checkout the TOMPECS branch: `git checkout research/tompecs-16`
+* Go to the parent sbt project: `cd powerapi-tompecs-16`
 * Launch sbt: `sbt`, and choose one of the project listed below: `> project ...`
 * Create a self-running app: `universal:packageZipTarball`
 * Get the app packaged as a tarball, extract it, configure it (`conf/`) and use it (`sudo ./bin/...`)
 
-All projects are listed in the `powerapi-tocs-16` project.
+All projects are listed in the `powerapi-tompecs-16` project.
 * `hpc-analysis-default`
 * `hpc-analysis-arm`
 * `exp-domain-pmodel-tegra-1c`
