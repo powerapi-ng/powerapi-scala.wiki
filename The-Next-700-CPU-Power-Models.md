@@ -1,7 +1,7 @@
 ## Overview
 This pages describes the settings, analysis and experiments presented in the TOMPECS submission.
 
-The source code is checked in the [TOMPECS'16](https://github.com/Spirals-Team/powerapi/tree/research/tompecs-16/powerapi-tocs-16) folder.
+The source code is checked in the [TOMPECS'17](https://github.com/Spirals-Team/powerapi/tree/research/tompecs-17/powerapi-tompecs-17) folder.
 
 ## Prerequisites
 To launch the analysis or the experiments, you must install:
@@ -30,13 +30,13 @@ The source code used for this experiment is checked inside the `exp-system-impac
 
 ### How to build?
 * Clone the repository: `git clone https://github.com/Spirals-Team/powerapi.git``
-* Checkout the TOMPECS branch: `git checkout research/tompecs-16`
-* Go to the parent sbt project: `cd powerapi-tompecs-16`
+* Checkout the TOMPECS branch: `git checkout research/tompecs-17`
+* Go to the parent sbt project: `cd powerapi-tompecs-17`
 * Launch sbt: `sbt`, and choose one of the project listed below: `> project ...`
 * Create a self-running app: `universal:packageZipTarball`
 * Get the app packaged as a tarball, extract it, configure it (`conf/`) and use it (`sudo ./bin/...`)
 
-All projects are listed in the `powerapi-tompecs-16` project.
+All projects are listed in the `powerapi-tompecs-17` project.
 * `hpc-analysis-default`
 * `hpc-analysis-arm`
 * `exp-domain-pmodel-tegra-1c`
