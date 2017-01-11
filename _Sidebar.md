@@ -14,6 +14,5 @@
 * [Reporters](https://github.com/Spirals-Team/powerapi/wiki/Reporters)
   * [fuse](https://github.com/Spirals-Team/powerapi/wiki/Fuse-reporter)
   * [rest](https://github.com/Spirals-Team/powerapi/wiki/REST-reporter)
-* Publications
-  * [TOCS '16](https://github.com/Spirals-Team/powerapi/wiki/The-Next-700-CPU-Power-Models)
-  * [Middleware '16](https://github.com/Spirals-Team/powerapi/wiki/PowerAPI:-A-Middleware-Toolkit-to-Learn-and-Monitor-the-CPU-Power-Consumption)
+* Under Submission
+  * [TOMPECS '16](https://github.com/Spirals-Team/powerapi/wiki/The-Next-700-CPU-Power-Models)
