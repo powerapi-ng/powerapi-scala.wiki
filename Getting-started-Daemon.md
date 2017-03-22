@@ -1,6 +1,6 @@
 ## How to acquire it
 
-You can [download](https://github.com/Spirals-Team/powerapi/releases/download/3.3/powerapi-daemon-3.3.tar.gz) the PowerAPI daemon and use it as described below.
+You can [download](https://github.com/Spirals-Team/powerapi/releases/download/4.0/powerapi-daemon.tgz) the PowerAPI daemon and use it as described below.
 
 ## How to use it
 
