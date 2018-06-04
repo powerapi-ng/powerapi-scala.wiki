@@ -1,7 +1,7 @@
 ## Overview
 This pages describes the settings, analysis and experiments presented in the TOMPECS submission.
 
-The source code is checked in the [TOMPECS'17](https://github.com/Spirals-Team/powerapi/tree/research/tompecs-17/powerapi-tompecs-17) folder.
+The source code is checked in the [JSS'18](https://github.com/Spirals-Team/powerapi/tree/research/tompecs-17/powerapi-tompecs-17) folder.
 
 ## Prerequisites
 To launch the analysis or the experiments, you must install:
