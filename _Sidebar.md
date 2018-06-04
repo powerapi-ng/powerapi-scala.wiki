@@ -15,4 +15,4 @@
   * [fuse](https://github.com/Spirals-Team/powerapi/wiki/Fuse-reporter)
   * [rest](https://github.com/Spirals-Team/powerapi/wiki/REST-reporter)
 * Under Submission
-  * [TOMPECS '17](https://github.com/Spirals-Team/powerapi/wiki/The-Next-700-CPU-Power-Models)
+  * [JSS'18](https://github.com/Spirals-Team/powerapi/wiki/The-Next-700-CPU-Power-Models)
