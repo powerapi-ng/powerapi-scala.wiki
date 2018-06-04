@@ -1,5 +1,5 @@
 ## Overview
-This pages describes the settings, analysis and experiments presented in the TOMPECS submission.
+This pages describes the settings, analysis and experiments presented in the JSS submission.
 
 The source code is checked in the [JSS'18](https://github.com/Spirals-Team/powerapi/tree/research/tompecs-17/powerapi-tompecs-17) folder.
 
