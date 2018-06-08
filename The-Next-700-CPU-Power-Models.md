@@ -36,7 +36,7 @@ The source code used for this experiment is checked inside the `exp-system-impac
 * Create a self-running app: `universal:packageZipTarball`
 * Get the app packaged as a tarball, extract it, configure it (`conf/`) and use it (`sudo ./bin/...`)
 
-All projects are listed in the `powerapi-tompecs-17` project.
+All projects are listed in the `powerapi-jss-18` project.
 * `hpc-analysis-default`
 * `hpc-analysis-arm`
 * `exp-domain-pmodel-tegra-1c`
