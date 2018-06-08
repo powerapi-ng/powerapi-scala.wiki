@@ -1,7 +1,7 @@
 ## Overview
 This pages describes the settings, analysis and experiments presented in the JSS submission.
 
-The source code is checked in the [JSS'18](https://github.com/Spirals-Team/powerapi/tree/research/tompecs-17/powerapi-tompecs-17) folder.
+The source code is checked in the [JSS'18](https://github.com/Spirals-Team/powerapi/tree/research/jss-17/powerapi-jss-17) folder.
 
 ## Prerequisites
 To launch the analysis or the experiments, you must install:
@@ -30,8 +30,8 @@ The source code used for this experiment is checked inside the `exp-system-impac
 
 ### How to build?
 * Clone the repository: `git clone https://github.com/Spirals-Team/powerapi.git``
-* Checkout the TOMPECS branch: `git checkout research/tompecs-17`
-* Go to the parent sbt project: `cd powerapi-tompecs-17`
+* Checkout the JSS branch: `git checkout research/jss-18`
+* Go to the parent sbt project: `cd powerapi-jss-18 `
 * Launch sbt: `sbt`, and choose one of the project listed below: `> project ...`
 * Create a self-running app: `universal:packageZipTarball`
 * Get the app packaged as a tarball, extract it, configure it (`conf/`) and use it (`sudo ./bin/...`)
