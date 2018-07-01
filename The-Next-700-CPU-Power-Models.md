@@ -1,7 +1,7 @@
 ## Overview
 This pages describes the settings, analysis and experiments presented in the JSS submission.
 
-The source code is checked in the [JSS'18](https://github.com/Spirals-Team/powerapi/tree/research/jss-17/powerapi-jss-17) folder.
+The source code is checked in the [JSS'18](https://github.com/Spirals-Team/powerapi/tree/research/jss-18/powerapi-jss-18) folder.
 
 ## Prerequisites
 To launch the analysis or the experiments, you must install:
